@@ -113,7 +113,7 @@ if(isset($_POST['submit'])) {
             <label><b>Phone No:</b></label>
             <div class="input-group mb-3">
               <div class="input-group-prepend">
-                <span class="input-group-text">+91</span>
+                <span class="input-group-text">+94</span>
               </div>
               <input type="tel" class="form-control" name="phone" placeholder="Enter your Phone Number" required pattern="[0-9]{10}" maxlength="10">
             </div>
