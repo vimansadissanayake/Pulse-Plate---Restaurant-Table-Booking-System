@@ -1,0 +1,16 @@
+🍽️ Pulse Plates 
+Restaurant Table Booking System
+
+This is a web application designed to simplify table reservations for a restaurant.
+ Built using the HTML,CSS , MySQL, PHP,javascript,bootstramp the system offers customers an easy-to-use interface for booking and checking their reservation status.
+
+✨ Key Features
+Online Table Booking: Customers can reserve a table by providing details like name, contact info, date, time, and the number of adults/children.
+
+Unique Booking ID: Each successful reservation generates a unique booking_id for tracking.
+
+Booking Status Check: Users can check the status of their reservation. 
+
+Database Management: The system uses a MySQL database (PulsePlates_db) with dedicated tables for tbl_booking, tbl_contact, and user management (users).
+
+Responsive Design: Implemented with Bootstrap for a mobile-friendly and professional layout.
